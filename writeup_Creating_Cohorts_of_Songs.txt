@@ -1,0 +1,10 @@
+The code contains the following functionalities:
+1. Data Loading and Reads the dataset, checks its structure, and identifies data types.
+2. Handles duplicate entries, checks for missing values, and processes the release_date column to extract the release_year.
+3. Creates a release_year feature and selects relevant numerical features for analysis, dropping irrelevant identifier columns.
+4. Computes descriptive statistics, visualizes data distributions using histograms and box plots, and generates a correlation heatmap. It also explores the relationship between song popularity and other features, as well as its trend over release years.
+5. Scales the selected numerical features using StandardScaler.
+6. Applies Principal Component Analysis (PCA) to reduce the feature set to two principal components.
+7. Uses the Elbow Method and Silhouette Score to evaluate and determine an optimal number of clusters for K-Means.
+8. Applies K-Means clustering to the PCA-transformed data, assigns cluster labels, and visualizes the resulting clusters and their centroids.
+9. Analyzes the characteristics of each cluster by calculating the mean of scaled features within each group and provides a textual interpretation of these clusters.
